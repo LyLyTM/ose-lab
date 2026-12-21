@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ose-lab"
+version = "0.1.0"
+description = "Exact small-scale laboratory for Order-Space Exploration in masked diffusion LMs (arXiv:2612.30508)"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["ose_lab"]
